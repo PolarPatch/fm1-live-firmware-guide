@@ -14,7 +14,7 @@ and a firmware can add any one of them on its own.
 | **Play**: the keys light up as you play | USB-MIDI notes (almost every firmware already) | standard MIDI | – |
 | **Sound**: waveform, spectrum, oscilloscope, level | USB audio (almost every firmware already) | standard USB audio | – |
 | **Play**: a turned knob's name and value, huge; the menus read out | the FM-1 Screen Reader | [fm1-reader](https://github.com/charlesvestal/fm1-reader), Charles Vestal | MPL-2.0 (`announce.c` in fm1-base) |
-| **Screen**: the FM-1's own screen, pixel for pixel | Big Screen, or fm1-base's screen mirror | [BIG_SCREEN.md](https://github.com/pfkellogg/fm1_open/blob/screen-out/BIG_SCREEN.md), Patrick F. Kellogg; [fm1-base](https://github.com/charlesvestal/fm1-base) `mirror = true` | MIT (`screen_mirror.c`); MPL-2.0 |
+| **Screen**: the FM-1's own screen, pixel for pixel | Big Screen, or fm1-base's screen mirror | [bigscreen.h](https://github.com/konsumer/foma/tree/main/bigscreen) (recommended), David Konsumer; [BIG_SCREEN.md](https://github.com/pfkellogg/fm1_open/blob/screen-out/BIG_SCREEN.md), Patrick F. Kellogg; [fm1-base](https://github.com/charlesvestal/fm1-base) `mirror = true` | MIT (`bigscreen.h`, `screen_mirror.c`); MPL-2.0 |
 | **Screen**: the panel's lights, and the panel played from the app | Big Screen's Key Lights and remote panel, or fm1-base's mirror remote | [BIG_SCREEN.md](https://github.com/pfkellogg/fm1_open/blob/screen-out/BIG_SCREEN.md#key-lights-and-the-remote-panel-mit); fm1-base | MIT; MPL-2.0 |
 | **Play**: buttons held, octave, knobs turned | PANEL OUT | [PANEL_OUT.md](https://github.com/PolarPatch/Arctic-scream-FM-1/blob/main/docs/PANEL_OUT.md), PolarPatch | CC0 protocol, MIT reference code |
 
@@ -33,7 +33,8 @@ difference between using your firmware and not. The same messages work with othe
 
 The protocols belong to their authors, and the links above go to their own documents, which are the reference. This
 page only gathers them. Screen reader: Charles Vestal. Big Screen, Key Lights and the remote panel: Patrick F. Kellogg
-([aikellogg.com](https://aikellogg.com)). fm1-base and its screen mirror: Charles Vestal. PANEL OUT: PolarPatch.
+([aikellogg.com](https://aikellogg.com)). Big Screen version 2 and `bigscreen.h`: David Konsumer. fm1-base and its
+screen mirror: Charles Vestal. PANEL OUT: PolarPatch.
 
 FM-1 Live is an independent app, not made or endorsed by M-VAVE. Found a mistake? Open an issue.
 
